@@ -7,9 +7,11 @@ MiniLearn is a lightweight Udemy-style learning platform built as part of the iL
 
 ## Demo
 
-Frontend: http://localhost:5173
+Frontend: http://localhost:3000
 
 Backend API: http://localhost:5000
+
+Demo Video: https://www.loom.com/share/de04a26eb02a4707854a4a417331e9fe
 
 
 ## Features
@@ -89,7 +91,7 @@ npm install
 npm run dev
 
 Frontend runs on:
-http://localhost:5173
+http://localhost:3000
 
 ---
 
